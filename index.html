@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ravi Kumar Gupta — Personal Biodata Portfolio</title>
+  <meta name="description" content="Personal & Family Biodata Portfolio of Ravi Kumar Gupta — Department of Posts, Central Government Employee, University of Delhi Alumnus, from Manpur, Umaria." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="locked-intro">
+  <!-- Ambient floating gold dust -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-grain"></div>
+  </div>
+
+  <!-- =========================================
+       WAX-SEAL ENVELOPE OPENING OVERLAY
+       ========================================= -->
+  <div id="envelope-overlay" class="envelope-overlay" role="dialog" aria-modal="true" aria-label="Open Ravi Kumar Gupta's Biodata">
+    <div class="envelope-stage">
+      <div class="envelope-invocation">॥ श्री गणेशाय नमः ॥</div>
+      <div class="envelope-card" id="envelope-card">
+        <div class="envelope-corner tl"></div>
+        <div class="envelope-corner tr"></div>
+        <div class="envelope-corner bl"></div>
+        <div class="envelope-corner br"></div>
+
+        <div class="envelope-flap"></div>
+
+        <div class="envelope-content">
+          <p class="envelope-kicker" data-i18n="env_kicker">A Personal Dispatch</p>
+          <h1 class="envelope-name">Ravi Kumar Gupta</h1>
+          <p class="envelope-sub" data-i18n="env_sub">Department of Posts · Govt. of India</p>
+
+          <button id="open-seal-btn" class="wax-seal-btn" aria-label="Break wax seal to open biodata">
+            <span class="wax-seal-ring"></span>
+            <span class="wax-seal-inner">
+              <span class="wax-monogram">RKG</span>
+              <span class="wax-hint" data-i18n="env_open">OPEN</span>
+            </span>
+          </button>
+
+          <p class="envelope-tap-note" data-i18n="env_tap">Tap the wax seal to open the biodata</p>
+        </div>
+      </div>
+
+      <button id="skip-intro-btn" class="skip-intro-btn" data-i18n="env_skip">Skip straight to portfolio →</button>
+    </div>
+  </div>
+
+  <!-- =========================================
+       TOP FLOATING NAVIGATION BAR
+       ========================================= -->
+  <header class="topbar" id="topbar">
+    <a href="#top" class="brand">
+      <span class="brand-seal">R</span>
+      <span class="brand-text">
+        <span class="brand-name">Ravi Kumar Gupta</span>
+        <span class="brand-sub" data-i18n="nav_sub">Personal Biodata</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="Section navigation">
+      <a href="#highlights" data-i18n="nav_highlights">Highlights</a>
+      <a href="#details" data-i18n="nav_details">Personal</a>
+      <a href="#journey" data-i18n="nav_journey">Journey</a>
+      <a href="#family" data-i18n="nav_family">Family</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </nav>
+
+    <div class="topbar-actions">
+      <button id="lang-toggle" class="pill-btn" title="Switch language between English and Hindi" aria-label="Toggle language">
+        <span id="lang-label">हिन्दी</span>
+      </button>
+      <button id="print-btn" class="pill-btn pill-btn-gold" title="Print or Save as PDF">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 9V2h12v7"></path>
+          <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+          <rect x="6" y="14" width="12" height="8"></rect>
+        </svg>
+        <span data-i18n="btn_pdf">Save PDF</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- =========================================
+       MAIN ROYAL DISPATCH SHEET
+       ========================================= -->
+  <main id="top" class="page-wrapper">
+    <div class="royal-frame">
+      <!-- Ornate frame corner accents -->
+      <span class="frame-ornament tl" aria-hidden="true"></span>
+      <span class="frame-ornament tr" aria-hidden="true"></span>
+      <span class="frame-ornament bl" aria-hidden="true"></span>
+      <span class="frame-ornament br" aria-hidden="true"></span>
+
+      <!-- HERO SECTION -->
+      <section class="hero">
+        <div class="invocation-block">
+          <span class="invocation-line" aria-hidden="true"></span>
+          <p class="invocation">॥ श्री गणेशाय नमः ॥</p>
+          <span class="invocation-line" aria-hidden="true"></span>
+        </div>
+
+        <p class="hero-kicker" data-i18n="hero_kicker">Official Personal Biodata · Est. 1998</p>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1 class="hero-title">Ravi Kumar<br /><span>Gupta</span></h1>
+
+            <p class="hero-role" data-i18n="hero_role">
+              Department of Posts · Group 'C' Central Government Employee
+            </p>
+
+            <p class="hero-summary" data-i18n="hero_summary">
+              A grounded, family-oriented University of Delhi graduate serving the nation with the Department of Posts, rooted in the warmth and values of Manpur, Umaria.
+            </p>
+
+            <div class="hero-badges">
+              <span class="badge badge-maroon">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                <span data-i18n="badge_edu">University of Delhi</span>
+              </span>
+              <span class="badge badge-gold">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span data-i18n="badge_job">Central Govt. (Group 'C')</span>
+              </span>
+              <span class="badge badge-outline">
+                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span data-i18n="badge_loc">Manpur, Umaria</span>
+              </span>
+            </div>
+
+            <div class="hero-cta">
+              <a href="tel:+918750712310" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span data-i18n="cta_call">Call Ravi</span>
+              </a>
+              <a href="#postcard" class="btn btn-secondary">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                <span data-i18n="cta_postcard">Send a Postcard</span>
+              </a>
+              <button id="share-btn" class="btn btn-ghost" type="button">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                <span data-i18n="cta_share">Share</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Postage Stamp Portrait Frame -->
+          <div class="stamp-column">
+            <div class="stamp-tilt-wrapper" id="stamp-card">
+              <div class="postage-stamp">
+                <div class="stamp-header">
+                  <span>INDIA POST · भारत</span>
+                  <span>EST. 1998</span>
+                </div>
+
+                <div class="stamp-photo-box" id="photo-box">
+                  <!-- Drop Ravi's real photo into this folder as ravi-photo.jpg -->
+                  <img
+                    id="ravi-photo"
+                    src="ravi-photo.jpg"
+                    alt="Portrait of Ravi Kumar Gupta"
+                    class="stamp-photo"
+                    onload="this.classList.add('loaded'); document.getElementById('photo-fallback').classList.add('hidden');"
+                    onerror="this.classList.add('error');"
+                  />
+
+                  <div id="photo-fallback" class="photo-fallback">
+                    <div class="fallback-emblem">RKG</div>
+                    <p class="fallback-title">Ravi Kumar Gupta</p>
+                    <p class="fallback-note" data-i18n="photo_hint">Add <code>ravi-photo.jpg</code> in this folder to show portrait</p>
+                    <label for="photo-upload-input" class="fallback-upload-btn" data-i18n="photo_preview_btn">
+                      Preview Photo Now
+                    </label>
+                    <input type="file" id="photo-upload-input" accept="image/*" hidden />
+                  </div>
+                </div>
+
+                <div class="stamp-footer">
+                  <span class="stamp-caption">RAVI KUMAR GUPTA</span>
+                  <span class="stamp-denom">★</span>
+                </div>
+              </div>
+
+              <!-- Circular Vintage Postmark Overlay -->
+              <div class="postmark" aria-hidden="true">
+                <div class="postmark-ring">
+                  <span class="pm-top">MANPUR · UMARIA</span>
+                  <span class="pm-date">16 · 12 · 1998</span>
+                  <span class="pm-bot">DEPT. OF POSTS</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="age-pill">
+              <span class="age-dot"></span>
+              <span id="dynamic-age-text">28 Years Old · Born 16 December 1998</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- AT A GLANCE STAMP GRID -->
+      <section id="highlights" class="section reveal">
+        <div class="section-head">
+          <p class="section-eyebrow" data-i18n="hl_eyebrow">At a Glance</p>
+          <h2 class="section-title" data-i18n="hl_title">Commemorative Highlights</h2>
+        </div>
+
+        <div class="mini-stamps-grid">
+          <article class="mini-stamp">
+            <span class="mini-stamp-tag">DOB</span>
+            <p class="mini-stamp-value">16 Dec 1998</p>
+            <p class="mini-stamp-label" id="hl-age-sub" data-i18n="hl_dob_sub">Place of Birth: Manpur</p>
+          </article>
+
+          <article class="mini-stamp">
+            <span class="mini-stamp-tag">EDU</span>
+            <p class="mini-stamp-value" data-i18n="hl_edu_val">University of Delhi</p>
+            <p class="mini-stamp-label" data-i18n="hl_edu_sub">Graduate</p>
+          </article>
+
+          <article class="mini-stamp mini-stamp-featured">
+            <span class="mini-stamp-tag">GOVT</span>
+            <p class="mini-stamp-value" data-i18n="hl_job_val">Department of Posts</p>
+            <p class="mini-stamp-label" data-i18n="hl_job_sub">Group 'C' Central Govt.</p>
+          </article>
+
+          <article class="mini-stamp">
+            <span class="mini-stamp-tag">FAM</span>
+            <p class="mini-stamp-value" data-i18n="hl_fam_val">4 Working Brothers</p>
+            <p class="mini-stamp-label" data-i18n="hl_fam_sub">Close-knit Family</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- PERSONAL DETAILS LEDGER -->
+      <section id="details" class="section reveal">
+        <div class="section-head">
+          <p class="section-eyebrow" data-i18n="pd_eyebrow">Section I</p>
+          <h2 class="section-title" data-i18n="pd_title">Personal Details</h2>
+        </div>
+
+        <div class="ledger-card">
+          <div class="ledger-row">
+            <span class="ledger-key" data-i18n="lbl_name">Name</span>
+            <span class="ledger-val ledger-val-strong">Ravi Kumar Gupta</span>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-key" data-i18n="lbl_gender">Gender</span>
+            <span class="ledger-val" data-i18n="val_gender">Male</span>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-key" data-i18n="lbl_dob">Date of Birth</span>
+            <span class="ledger-val" id="ledger-dob">16 December 1998</span>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-key" data-i18n="lbl_pob">Place of Birth</span>
+            <span class="ledger-val" data-i18n="val_pob">Manpur</span>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-key" data-i18n="lbl_complexion">Complexion</span>
+            <span class="ledger-val" data-i18n="val_complexion">Fair</span>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-key" data-i18n="lbl_education">Highest Education</span>
+            <span class="ledger-val" data-i18n="val_education">Graduated from University of Delhi</span>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-key" data-i18n="lbl_occupation">Job / Occupation</span>
+            <span class="ledger-val ledger-val-accent" data-i18n="val_occupation">
+              Department of Posts, Group 'C' Central Government Employee
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- JOURNEY ROUTE TIMELINE -->
+      <section id="journey" class="section reveal">
+        <div class="section-head">
+          <p class="section-eyebrow" data-i18n="jr_eyebrow">The Postal Route</p>
+          <h2 class="section-title" data-i18n="jr_title">Journey So Far</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot">1</div>
+            <div class="timeline-body">
+              <span class="timeline-year">1998</span>
+              <h3 data-i18n="jr_1_title">Roots in Manpur, Umaria</h3>
+              <p data-i18n="jr_1_desc">Born on 16 December 1998 into a warm, supportive family in Chilhari, Manpur, Umaria.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot">2</div>
+            <div class="timeline-body">
+              <span class="timeline-year" data-i18n="jr_2_tag">Education</span>
+              <h3 data-i18n="jr_2_title">Graduated from University of Delhi</h3>
+              <p data-i18n="jr_2_desc">Earned graduation from the prestigious University of Delhi, building strong academic foundations.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot">3</div>
+            <div class="timeline-body">
+              <span class="timeline-year" data-i18n="jr_3_tag">Career</span>
+              <h3 data-i18n="jr_3_title">Department of Posts, Govt. of India</h3>
+              <p data-i18n="jr_3_desc">Proudly serving as a Group 'C' Central Government Employee in the Department of Posts.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item timeline-item-next">
+            <div class="timeline-dot">★</div>
+            <div class="timeline-body">
+              <span class="timeline-year" data-i18n="jr_4_tag">Next Chapter</span>
+              <h3 data-i18n="jr_4_title">A New Journey Together</h3>
+              <p data-i18n="jr_4_desc">Looking forward to welcoming a kind, understanding life partner and uniting two loving families.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAMILY DETAILS & VISUAL TREE -->
+      <section id="family" class="section reveal">
+        <div class="section-head">
+          <p class="section-eyebrow" data-i18n="fm_eyebrow">Section II</p>
+          <h2 class="section-title" data-i18n="fm_title">Family Details</h2>
+        </div>
+
+        <div class="family-tree-card">
+          <div class="family-parents">
+            <div class="parent-box">
+              <span class="parent-role" data-i18n="lbl_father">Father</span>
+              <h3 class="parent-name">Manoj Gupta</h3>
+              <p class="parent-meta" data-i18n="val_father_occ">Business</p>
+            </div>
+
+            <div class="parent-connector" aria-hidden="true">
+              <span class="connector-heart">✦</span>
+            </div>
+
+            <div class="parent-box">
+              <span class="parent-role" data-i18n="lbl_mother">Mother</span>
+              <h3 class="parent-name">Triveni Gupta</h3>
+              <p class="parent-meta" data-i18n="val_mother_meta">Heart of the Family</p>
+            </div>
+          </div>
+
+          <div class="tree-stem" aria-hidden="true"></div>
+
+          <div class="brothers-banner">
+            <p class="brothers-label" data-i18n="lbl_siblings">Siblings</p>
+            <p class="brothers-statement" data-i18n="val_siblings">
+              “We are four brothers, and all of us are working.”
+            </p>
+            <div class="brothers-pillars">
+              <span class="pillar pillar-ravi">1 · Ravi Kumar Gupta ★</span>
+              <span class="pillar" data-i18n="bro_2">2 · Working Brother</span>
+              <span class="pillar" data-i18n="bro_3">3 · Working Brother</span>
+              <span class="pillar" data-i18n="bro_4">4 · Working Brother</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT DETAILS -->
+      <section id="contact" class="section reveal">
+        <div class="section-head">
+          <p class="section-eyebrow" data-i18n="ct_eyebrow">Section III</p>
+          <h2 class="section-title" data-i18n="ct_title">Contact Details</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <span class="contact-role" data-i18n="lbl_ravi_contact">Contact No. (Ravi)</span>
+            <p class="contact-number">8750712310</p>
+            <div class="contact-actions">
+              <a href="tel:+918750712310" class="mini-btn mini-btn-solid" data-i18n="btn_call">Call</a>
+              <a href="https://wa.me/918750712310?text=Namaste%20Ravi%20ji%2C%20I%20saw%20your%20biodata%20portfolio." target="_blank" rel="noopener" class="mini-btn mini-btn-wa">WhatsApp</a>
+              <button class="mini-btn copy-btn" data-copy="8750712310" data-i18n="btn_copy">Copy</button>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <span class="contact-role" data-i18n="lbl_father_contact">Father Contact No. (Manoj Gupta)</span>
+            <p class="contact-number">9630393324</p>
+            <div class="contact-actions">
+              <a href="tel:+919630393324" class="mini-btn mini-btn-solid" data-i18n="btn_call">Call</a>
+              <a href="https://wa.me/919630393324?text=Namaste%20Manoj%20ji%2C%20we%20viewed%20Ravi%20Kumar%20Gupta%27s%20biodata." target="_blank" rel="noopener" class="mini-btn mini-btn-wa">WhatsApp</a>
+              <button class="mini-btn copy-btn" data-copy="9630393324" data-i18n="btn_copy">Copy</button>
+            </div>
+          </div>
+
+          <div class="contact-card contact-card-wide">
+            <span class="contact-role" data-i18n="lbl_address">Address</span>
+            <p class="contact-address">Chilhari, Manpur, Umaria</p>
+            <div class="contact-actions">
+              <a href="https://www.google.com/maps/search/?api=1&query=Chilhari+Manpur+Umaria+Madhya+Pradesh" target="_blank" rel="noopener" class="mini-btn mini-btn-solid" data-i18n="btn_maps">Open in Maps</a>
+              <button class="mini-btn copy-btn" data-copy="Chilhari, Manpur, Umaria" data-i18n="btn_copy_addr">Copy Address</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- INTERACTIVE POSTCARD TO WHATSAPP -->
+      <section id="postcard" class="section reveal no-print">
+        <div class="section-head">
+          <p class="section-eyebrow" data-i18n="pc_eyebrow">Interactive Dispatch</p>
+          <h2 class="section-title" data-i18n="pc_title">Send a Postcard</h2>
+        </div>
+
+        <div class="postcard">
+          <div class="postcard-left">
+            <p class="postcard-heading" data-i18n="pc_heading">Leave a warm note</p>
+            <div class="quick-notes">
+              <button type="button" class="chip" data-note="Namaste! We really liked Ravi's biodata and would love to connect with your family." data-i18n="pc_chip_1">Liked the biodata</button>
+              <button type="button" class="chip" data-note="Namaste! Could we schedule a call to know more about Ravi and your family?" data-i18n="pc_chip_2">Schedule a call</button>
+              <button type="button" class="chip" data-note="Namaste! Sharing our warm regards after viewing Ravi Kumar Gupta's biodata." data-i18n="pc_chip_3">Warm regards</button>
+            </div>
+            <textarea
+              id="postcard-message"
+              class="postcard-textarea"
+              rows="4"
+              placeholder="Write your greeting here..."
+            >Namaste! We really liked Ravi's biodata and would love to connect with your family.</textarea>
+          </div>
+
+          <div class="postcard-divider" aria-hidden="true"></div>
+
+          <div class="postcard-right">
+            <div class="postcard-stamp-badge">
+              <span>INDIA POST</span>
+              <strong>AIR MAIL</strong>
+            </div>
+
+            <div class="postcard-to">
+              <span class="to-label" data-i18n="pc_to">Send To:</span>
+              <label class="radio-option">
+                <input type="radio" name="recipient" value="919630393324" checked />
+                <span data-i18n="pc_father">Manoj Gupta (Father)</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="recipient" value="918750712310" />
+                <span data-i18n="pc_ravi">Ravi Kumar Gupta</span>
+              </label>
+            </div>
+
+            <button id="send-postcard-btn" type="button" class="btn btn-primary btn-full">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              <span data-i18n="pc_send">Stamp &amp; Send on WhatsApp</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="sheet-footer">
+        <div class="footer-rule"></div>
+        <p class="footer-name">RAVI KUMAR GUPTA &bull; PERSONAL BIODATA</p>
+        <p class="footer-sub">Chilhari, Manpur, Umaria &middot; ॥ शुभम् भवतु ॥</p>
+      </footer>
+    </div>
+  </main>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
